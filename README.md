@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm Mohammad Azam Raza 👋
 
-<!--
-**azamraza7037-cell/azamraza7037-cell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Frontend Developer | AI Automation Specialist | WordPress & Shopify Expert
 
-Here are some ideas to get you started:
+I build modern websites, AI-powered solutions, and business automation systems that help companies grow.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+- 💻 Frontend Developer
+- ⚛️ React Developer
+- 🤖 AI Automation & AI Agents
+- 🌐 WordPress & Shopify Expert
+- 📈 SEO & Digital Marketing
+- ✍️ Content Writer
+- 📊 Data Entry Specialist
+
+## 🛠️ Tech Stack
+
+- HTML5
+- CSS3
+- JavaScript
+- React
+- WordPress
+- Shopify
+- Git & GitHub
+- ChatGPT
+- AI Automation
+- SEO
+
+## 🌟 Current Projects
+
+- AI Agency Website
+- Shopify Landing Page
+- AI Chatbot
+- Admin Dashboard
+- Restaurant Website
+
+## 📫 Connect With Me
+
+- Portfolio: https://azamraza7037-cell.github.io/portfolio/
+
+⭐ Always learning, always building.
